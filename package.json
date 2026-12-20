@@ -1,0 +1,46 @@
+{
+  "name": "dsh-elang-reading",
+  "version": "1.0.0",
+  "private": true,
+  "description": "在 DeepSeek Harness 内通过独立浏览器辅助完成浙江大学慧学外语「书海遨游」阅读练习。",
+  "license": "MIT",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "elang",
+    "zju"
+  ],
+  "type": "module",
+  "scripts": {
+    "check": "node --check index.js && node --check lib/elang.js",
+    "test": "node --test --test-isolation=none test/elang.test.mjs test/plugin.test.mjs"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "vendor/playwright-core",
+    "cordis.patch.yml",
+    "locale",
+    "README.md",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md",
+    "SECURITY.md",
+    "CHANGELOG.md",
+    "icon.svg"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+# Local runtime data: login cookies, browser state and saved topic/results.
+profile/
+tmp/
+state.json
+captcha.png
+
+# Local configuration and logs that may contain private information.
+.env
+.env.*
+*.log
+
+# Dependencies or temporary test data created while developing.
+node_modules/
+.test-tmp-*/
+coverage/
+
+# Editor and OS files.
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

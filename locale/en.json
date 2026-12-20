@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Elang reading practice assistant",
+    "description": "Assist with Zhejiang University Elang Reading Voyage exercises directly inside DSH. The elang_reading tool lists the reading topics available to the signed-in account, lets each user choose a topic, opens unfinished articles, returns the passage and questions, records answers, scrolls to unlock submission, waits for the two-minute timer, submits, verifies the score, and moves on. It uses a separate local Edge/Chrome profile for the user's own account. If the saved login expires, the login action opens a browser window for the user to sign in. Tool output and skill instructions are in Chinese."
+  }
+}

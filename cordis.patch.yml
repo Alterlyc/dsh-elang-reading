@@ -1,0 +1,5 @@
+- insert:
+    - id: elang-reading
+      name: 'dsh-elang-reading'
+      config:
+        headless: true
